@@ -2,7 +2,7 @@
 <html>
 
 <head>
-  <title>SimpleCalc - Command Line Calculator</title>
+
 </head>
 
 <body>
